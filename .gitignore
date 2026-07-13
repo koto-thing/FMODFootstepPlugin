@@ -1,0 +1,11 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+.idea/
+FMODFoot.F2B9A684/
+Footstep.B1C0D153/
+x64/
+output/audio/
